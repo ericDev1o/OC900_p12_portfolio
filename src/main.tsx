@@ -10,14 +10,14 @@ import Layout from './components/containers/Layout';
 import Home from './pages/Home';
 
 const root = document.getElementById('root');
-if(root) {
+if (root) {
   createRoot(root).render(
     <StrictMode>
       <SkillsLogoProvider>
         <Layout>
           <Home />
         </Layout>
-       </SkillsLogoProvider>
-    </StrictMode>
+      </SkillsLogoProvider>
+    </StrictMode>,
   );
 }

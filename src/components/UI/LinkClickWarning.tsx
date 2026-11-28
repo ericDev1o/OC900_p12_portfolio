@@ -1,5 +1,7 @@
 export default function LinkClickWarning() {
-    return <span className='
+  return (
+    <span
+      className="
         absolute  
         mb-2 
         inset-x-0 
@@ -22,8 +24,9 @@ export default function LinkClickWarning() {
         duration-600 
         ease-in-out 
         group-hover:opacity-100
-        group-focus-within:opacity-100'
+        group-focus-within:opacity-100"
     >
-        🔒 Vérifiez toujours l'URL avant de cliquer!
+      🔒 Vérifiez toujours l'URL avant de cliquer!
     </span>
+  );
 }

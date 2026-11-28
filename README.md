@@ -3,7 +3,7 @@
 [![Accessibility tests](https://img.shields.io/badge/tests-manual-yellow.svg)](#test-please)
 
 ## clone & install using yarn, be welcome
-git clone https://github.com/ericDev1o/OC900_p12_portfolio.git
+git clone -b main https://github.com/ericDev1o/OC900_p12_portfolio.git
 yarn install
 ### detail: default branch is gh-pages
 ### you should, as often as possible, run

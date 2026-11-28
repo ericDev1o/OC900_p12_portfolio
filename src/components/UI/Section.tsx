@@ -2,12 +2,11 @@ import type { ComponentPropsWithRef } from 'react';
 
 type SectionProps = ComponentPropsWithRef<'section'>;
 
-const Section = ({
-        children, ...props
-    }: SectionProps) => {
-    return <section
-        {...props}  
-        className={`
+const Section = ({ children, ...props }: SectionProps) => {
+  return (
+    <section
+      {...props}
+      className={`
             odd:bg-gray-950 
             even:bg-gray-800  
             pb-22 
@@ -15,8 +14,9 @@ const Section = ({
             ${props.className || ''}
             `}
     >
-        { children }
+      {children}
     </section>
+  );
 };
 
 Section.displayName = 'Section';

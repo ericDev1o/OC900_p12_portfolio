@@ -1,16 +1,8 @@
-export default function LinkNav(
-    {
-        href,
-        text
-    }:
-    {
-        href: string,
-        text: string
-    }
-){
-    return <a 
-        href={ href }
-        className='
+export default function LinkNav({ href, text }: { href: string; text: string }) {
+  return (
+    <a
+      href={href}
+      className="
             block  
             px-4 
             py-2 
@@ -22,8 +14,9 @@ export default function LinkNav(
             hover:text-blue-600
             focus-visible:ring-4 
             focus-visible:ring-blue-300 
-            focus-visible:ring-offset-2'
+            focus-visible:ring-offset-2"
     >
-        { text }
+      {text}
     </a>
+  );
 }

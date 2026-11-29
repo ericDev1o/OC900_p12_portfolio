@@ -1,25 +1,25 @@
 type IconLinkProps = {
-  href: string
-  src: string | undefined
-  alt: string
-  classNameImgWidthHeight: string
-  classNameA?: string
-  srcSet?: string
-}
+  href: string;
+  src: string | undefined;
+  alt: string;
+  classNameImgWidthHeight: string;
+  classNameA?: string;
+  srcSet?: string;
+};
 
 export function IconLink({
   href,
   src,
   alt,
-  classNameImgWidthHeight='',
-  classNameA='',
-  srcSet=''
+  classNameImgWidthHeight = '',
+  classNameA = '',
+  srcSet = '',
 }: IconLinkProps) {
   return (
     <a
       href={href}
-      target='_blank'
-      rel='noopener noreferrer'
+      target="_blank"
+      rel="noopener noreferrer"
       className={`
         focus-visible:outline-2
         focus-visible:outline-blue-500
@@ -42,9 +42,9 @@ export function IconLink({
           ease-in-out 
           ${classNameImgWidthHeight}
         `}
-        loading='lazy'
-        decoding='async'
+        loading="lazy"
+        decoding="async"
       />
     </a>
-  )
+  );
 }

@@ -1,41 +1,35 @@
-import {
-  type JSX,
-  type ReactNode, 
-  useState 
-} from 'react';
-  
-/** 
- * Accordion component that animates open / close in 0.6s. 
- * 
+import { type JSX, type ReactNode, useState } from 'react';
+
+/**
+ * Accordion component that animates open / close in 0.6s.
+ *
  * Note: <details><summary> isn't used because its closing animation cannot be customized.
- * 
+ *
  * @param {string} summary is the label of hidden content.
  * @param {ReactNode} children is the content inside the accordion.
  * @returns {JSX.Element} A div containing the summary button, arrow and hidden content.
  */
-export default function Accordion(
-  { 
-    summary, 
-    children 
-  }: { 
-    summary: string; 
-    children: ReactNode 
-  }): JSX.Element {
-
+export default function Accordion({
+  summary,
+  children,
+}: {
+  summary: string;
+  children: ReactNode;
+}): JSX.Element {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
-    <div 
-      className=' 
+    <div
+      className=" 
         w-full 
         rounded 
-        shadow'
+        shadow"
     >
       <button
-        type='button' 
-        aria-expanded={isOpen} 
-        onClick={() => setIsOpen((prev) => !prev)} 
-        className='
+        type="button"
+        aria-expanded={isOpen}
+        onClick={() => setIsOpen((prev) => !prev)}
+        className="
           w-full 
           cursor-pointer 
           list-none 
@@ -50,26 +44,18 @@ export default function Accordion(
           select-none
           focus-visible:ring-4 
           focus-visible:ring-blue-300 
-          focus-visible:ring-offset-2'
+          focus-visible:ring-offset-2"
       >
         {summary}
-        <span className='sr-only'>
-          (isOpen 
-            ? 'section ouverte'
-            : 'section fermée'
-          )
-        </span>
+        <span className="sr-only">(isOpen ? 'section ouverte' : 'section fermée' )</span>
         <span
-          aria-hidden='true'
+          aria-hidden="true"
           className={`
             inline-block 
             motion-safe:transition-transform 
             motion-safe:duration-600 
             motion-safe:ease-in-out 
-            ${ isOpen 
-              ? 'rotate-180'
-              : 'rotate-0'
-            }
+            ${isOpen ? 'rotate-180' : 'rotate-0'}
           `}
         >
           ▼
@@ -84,11 +70,11 @@ export default function Accordion(
           ${isOpen ? 'grid-rows-[1fr]' : 'grid-rows-[0fr]'}
         `}
       >
-        <div 
-          className='
+        <div
+          className="
             overflow-hidden 
             px-4 
-            py-3'
+            py-3"
         >
           {children}
         </div>

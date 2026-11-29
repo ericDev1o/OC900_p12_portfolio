@@ -1,18 +1,10 @@
-export default function Link(
-    {
-        href,
-        text
-    }:
-    {
-        href: string,
-        text: string
-    }
-){
-    return <a 
-        href={ href }
-        target='_blank'
-        rel='noopener noreferrer' 
-        className='
+export default function Link({ href, text }: { href: string; text: string }) {
+  return (
+    <a
+      href={href}
+      target="_blank"
+      rel="noopener noreferrer"
+      className="
         px-4 
         py-2 
         text-blue-300 
@@ -23,8 +15,9 @@ export default function Link(
         hover:text-blue-600
         focus-visible:ring-4 
         focus-visible:ring-blue-300 
-        focus-visible:ring-offset-2'
+        focus-visible:ring-offset-2"
     >
-       { text }
+      {text}
     </a>
+  );
 }

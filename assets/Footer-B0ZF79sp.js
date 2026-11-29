@@ -1,4 +1,4 @@
-import{a as e,o as t,r as n,t as r}from"./index-Baw5RJZ6.js";var i=t(),a=e();function o(){let e=(0,i.useRef)(null),t=()=>{e.current&&!e.current.open&&(e.current.showModal(),e.current.focus())},o=()=>{e.current&&e.current.open&&e.current.close()};return(0,a.jsxs)(`footer`,{className:`
+import{a as e,o as t,r as n,t as r}from"./index-BKq-JUvt.js";var i=t(),a=e();function o(){let e=(0,i.useRef)(null),t=()=>{e.current&&!e.current.open&&(e.current.showModal(),e.current.focus())},o=()=>{e.current?.open&&e.current.close()},s=t=>{t.target===t.currentTarget&&e.current?.close()},c=e=>{e.preventDefault(),o()};return(0,a.jsxs)(`footer`,{className:`
             group 
             px-4 
             pb-15 
@@ -19,7 +19,7 @@ import{a as e,o as t,r as n,t as r}from"./index-Baw5RJZ6.js";var i=t(),a=e();fun
                     hover:text-blue-600
                     focus-visible:ring-4 
                     focus-visible:ring-blue-300 
-                    focus-visible:ring-offset-2`,children:`mentions légales`}),(0,a.jsx)(r,{})]}),(0,a.jsxs)(`dialog`,{ref:e,"aria-labelledby":`legal-title`,"aria-modal":`true`,onCancel:e=>{e.preventDefault(),o()},className:`
+                    focus-visible:ring-offset-2`,children:`mentions légales`}),(0,a.jsx)(r,{})]}),(0,a.jsxs)(`dialog`,{ref:e,"aria-labelledby":`legal-title`,"aria-modal":`true`,onCancel:c,onClick:s,onKeyDown:e=>{e.key===`Escape`&&c()},className:`
                 p-10 
                 max-w-[80vw] 
                 m-auto
@@ -28,7 +28,7 @@ import{a as e,o as t,r as n,t as r}from"./index-Baw5RJZ6.js";var i=t(),a=e();fun
                 bg-gray-200
                 text-center
                 backdrop:bg-black/40
-                backdrop:backdrop-blur-sm`,children:[(0,a.jsxs)(`section`,{role:`presentation`,onClick:t=>{t.target===t.currentTarget&&e.current?.close()},className:`
+                backdrop:backdrop-blur-sm`,children:[(0,a.jsxs)(`section`,{className:`
                     p-10 
                     overflow-y-auto 
                     max-h-[calc(80vh-5rem)]`,children:[(0,a.jsx)(`div`,{className:`

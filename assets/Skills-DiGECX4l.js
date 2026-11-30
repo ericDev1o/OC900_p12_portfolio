@@ -1,4 +1,4 @@
-import{t as e}from"./skills-DxN9Ejvt.js";import{a as t,i as n}from"./index-BKq-JUvt.js";var r=t();function i({logoURI:e,altText:t,width:n,height:i}){return(0,r.jsx)(`img`,{src:e,width:n,height:i,className:`
+import{t as e}from"./skills-DxN9Ejvt.js";import{a as t,i as n}from"./index-DrhVlcoL.js";var r=t();function i({logoURI:e,altText:t,width:n,height:i}){return(0,r.jsx)(`img`,{src:e,width:n,height:i,className:`
             p-6 
             w-auto 
             object-contain 

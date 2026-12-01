@@ -103,5 +103,60 @@
         "key": "excalidraw", 
         "width": 154, 
         "height": 55
+    },
+    {
+        "key": "docker", 
+        "width": 70, 
+        "height": 55
+    },
+    {
+        "key": "cypress", 
+        "width": 110, 
+        "height": 50
+    },
+    {
+        "key": "xUnit", 
+        "width": 59, 
+        "height": 50
+    },
+    {
+        "key": "openAPI", 
+        "width": 182, 
+        "height": 55
+    },
+    {
+        "key": "SQLServer", 
+        "width": 196, 
+        "height": 55
+    },
+    {
+        "key": "Csharp", 
+        "width": 49, 
+        "height": 55
+    },
+    {
+        "key": "dotnet", 
+        "width": 55, 
+        "height": 55
+    },
+    {
+        "key": "EFCore", 
+        "width": 55, 
+        "height": 55
+    },
+    {
+        "key": "wordPress", 
+        "width": 55, 
+        "height": 55
+    },
+    {
+        "key": "copilot", 
+        "width": 239, 
+        "height": 55
+    },
+    {
+        "key": "biome", 
+        "width": 228, 
+        "height": 55
     }
 ]

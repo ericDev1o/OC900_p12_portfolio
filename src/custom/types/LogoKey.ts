@@ -33,4 +33,16 @@ export type LogoKey =
   | 'Eretina'
   | 'feedly'
   | 'notion'
-  | 'excalidraw';
+  | 'excalidraw'
+  | 'docker'
+  | 'cypress'
+  | 'xUnit'
+  | 'openAPI'
+  | 'SQLServer'
+  | 'Csharp'
+  | 'dotnet'
+  | 'EFCore'
+  | 'wordPress'
+  | 'copilot'
+  | 'biome'
+  ;

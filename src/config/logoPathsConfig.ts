@@ -32,4 +32,15 @@ export const logos: Record<LogoKey, string> = {
   feedly: `${fullPath}feedly.webp`,
   notion: `${fullPath}notion.webp`,
   excalidraw: `${fullPath}excalidraw.webp`,
+  docker: `${fullPath}docker.webp`,
+  cypress: `${fullPath}cypress.webp`,
+  xUnit: `${fullPath}xUnit.webp`,
+  openAPI: `${fullPath}openAPI.webp`,
+  SQLServer: `${fullPath}SQLServer.webp`,
+  Csharp: `${fullPath}Csharp.webp`,
+  dotnet: `${fullPath}dotnet.webp`,
+  EFCore: `${fullPath}EFCore.webp`,
+  wordPress: `${fullPath}wordPress.webp`,
+  copilot: `${fullPath}copilot.webp`,
+  biome: `${fullPath}biome.webp`
 };

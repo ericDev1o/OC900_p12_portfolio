@@ -14,7 +14,7 @@ const Portfolio = lazy(() => import('../components/containers/Portfolio'));
 
 export default function Home() {
   const basePath = import.meta.env.BASE_URL || '/';
-  const CVPath = `${basePath}CV/CV_integrateur_web_react_Eric_F.pdf`;
+  const CVPath = `${basePath}CV/CV_dev-produit-web_Eric-Faraut.pdf`;
   const photoPath = `${basePath}CV/photoCV_w100px.webp`;
   const photoPathRetina = `${basePath}CV/photoCV_w150px.webp`;
   const trainingPath = `${basePath}files/900-integrateur-web-fr-standard.pdf`;

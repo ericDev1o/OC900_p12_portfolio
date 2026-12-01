@@ -31,7 +31,7 @@ export default function Header() {
             "
         >
           <li>
-            <LinkNav href="#vous&moi=nous" text="nous" />
+            <LinkNav href="#vous+moi=nous" text="nous" />
           </li>
           <li>
             <LinkNav href="#competences" text="compétences" />

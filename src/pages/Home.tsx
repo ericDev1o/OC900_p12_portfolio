@@ -66,7 +66,7 @@ export default function Home() {
           </h2>
         </Section>
         <Section>
-          <Title level={3} id="vous&moi=nous">
+          <Title level={3} id="vous+moi=nous">
             À propos de moi
           </Title>
           <p

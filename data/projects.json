@@ -137,11 +137,11 @@
         "title": "portfolio",
         "contexte": "Réalisation d’un site vitrine professionnel pour mettre en avant des services, avec une planification agile et un développement full-code. Le défi principal était de concilier fonctionnalité, accessibilité et performances tout en respectant des délais aussi réalistes que possible.",
         "objectifs": "Créer un site simple mais attractif avec des animations douces et un appel au contact efficace. Assurer une accessibilité optimale et de bonnes performances, tout en validant la qualité via des outils de test automatisés et manuels.",
-        "stackTechnique": "HTML, CSS, TypeScript, React, TailwindCSS, rendu côté client poussé grâce aux outils d’analyse tels que Lighthouse, axe Dev Tools, ainsi que Notion Kanban pour la gestion agile.",
-        "competencesDeveloppees": "Découpage frontend en composants react, accessibilité solide et performances en progrès. Début opérationnel d'automatisation des tests avec playwright et stylelint.",
-        "resultatsEtImpact": "Livraison d’une version 0.1.2 soutenable, fonctionnelle, respectant les standards, avec une amélioration notable de l’accessibilité et des performances mesurées par Lighthouse.",
+        "stackTechnique": "HTML 5, CSS 3, TypeScript 7, React 19, TailwindCSS 4, rendu côté client poussé grâce aux outils d’analyse tels que Lighthouse, axe Dev Tools, ainsi que Notion Kanban pour la gestion agile.",
+        "competencesDeveloppees": "Découpage frontend en composants React, accessibilité solide et performances en progrès. Début opérationnel d'automatisation des tests avec Axe-core 4 / Playwright 1.",
+        "resultatsEtImpact": "Déploiement d’une version 0.1.2 soutenable, fonctionnelle, respectant les standards, avec une amélioration notable de l’accessibilité et des performances mesurées par Lighthouse.",
         "perspectivesAmelioration": "Ce projet a mis en évidence l’intérêt de l’éco-conception web. Une réécriture en Astro permettrait de conserver les fonctionnalités tout en réduisant significativement le JavaScript embarqué (> 60 kB). Les évolutions UX (navigation et filtrage des projets, enrichissement du contenu) seraient priorisées selon les retours utilisat·rice·eur·s",
-        "logos": ["HTML", "CSS", "TS", "tailwindCSS", "react", "lighthouse", "WAvE", "axeDevTool", "greenITanalysis", "feedly", "stylelint", "playwright", "notion", "gitHub"]
+        "logos": ["HTML", "CSS", "TS", "tailwindCSS", "react", "lighthouse", "WAvE", "axeDevTool", "greenITanalysis", "feedly", "playwright", "notion", "gitHub", "biome"]
     },
     {
         "URL": "https://foodsaver-web.onrender.com",

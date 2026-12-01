@@ -1,4 +1,4 @@
-import{a as e,o as t,r as n,t as r}from"./index-KSTPLXlA.js";var i=t(),a=e();function o(){let e=(0,i.useRef)(null),t=()=>{e.current&&!e.current.open&&(e.current.showModal(),e.current.focus())},o=()=>{e.current?.open&&e.current.close()};return(0,a.jsxs)(`footer`,{className:`
+import{a as e,o as t,r as n,t as r}from"./index-moEJhUBi.js";var i=t(),a=e();function o(){let e=(0,i.useRef)(null),t=()=>{e.current&&!e.current.open&&(e.current.showModal(),e.current.focus())},o=()=>{e.current?.open&&e.current.close()};return(0,a.jsxs)(`footer`,{className:`
         group 
         px-4 
         pb-15 

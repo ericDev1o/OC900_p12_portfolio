@@ -39,5 +39,8 @@ export const logos: Record<LogoKey, string> = {
   SQLServer: `${fullPath}SQLServer.webp`,
   Csharp: `${fullPath}Csharp.webp`,
   dotnet: `${fullPath}dotnet.webp`,
-  EFCore: `${fullPath}EFCore.webp`
+  EFCore: `${fullPath}EFCore.webp`,
+  wordPress: `${fullPath}wordPress.webp`,
+  copilot: `${fullPath}copilot.webp`,
+  biome: `${fullPath}biome.webp`
 };

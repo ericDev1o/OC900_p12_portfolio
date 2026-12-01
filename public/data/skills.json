@@ -143,5 +143,20 @@
         "key": "EFCore", 
         "width": 55, 
         "height": 55
+    },
+    {
+        "key": "wordPress", 
+        "width": 55, 
+        "height": 55
+    },
+    {
+        "key": "copilot", 
+        "width": 239, 
+        "height": 55
+    },
+    {
+        "key": "biome", 
+        "width": 228, 
+        "height": 55
     }
 ]

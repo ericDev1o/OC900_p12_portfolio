@@ -41,4 +41,8 @@ export type LogoKey =
   | 'SQLServer'
   | 'Csharp'
   | 'dotnet'
-  | 'EFCore';
+  | 'EFCore'
+  | 'wordPress'
+  | 'copilot'
+  | 'biome'
+  ;

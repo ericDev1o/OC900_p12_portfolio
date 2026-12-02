@@ -5,10 +5,6 @@ dist
 .git
 .gitignore
 
-.prettierrc
-eslint.config.ts
-stylelint.config.mjs
-
 Dockerfile*
 .dockerignore
 

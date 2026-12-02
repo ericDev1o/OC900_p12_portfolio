@@ -23,7 +23,6 @@ export type LogoKey =
   | 'WAvE'
   | 'axeDevTool'
   | 'greenITanalysis'
-  | 'stylelint'
   | 'playwright'
   | 'linkedIn'
   | 'linkedInRetina'

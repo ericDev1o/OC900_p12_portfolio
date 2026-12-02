@@ -21,7 +21,6 @@ export const logos: Record<LogoKey, string> = {
   WAvE: `${fullPath}WAvE.webp`,
   axeDevTool: `${fullPath}axeDevTool.webp`,
   greenITanalysis: `${fullPath}greenITanalysis.webp`,
-  stylelint: `${fullPath}stylelint.webp`,
   playwright: `${fullPath}playwright.webp`,
   linkedIn: `${fullPath}linkedIn.webp`,
   linkedInRetina: `${fullPath}linkedIn_w90px.webp`,

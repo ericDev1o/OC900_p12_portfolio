@@ -80,11 +80,6 @@
         "height": 31
     },
     {
-        "key": "stylelint", 
-        "width": 153, 
-        "height": 55
-    },
-    {
         "key": "playwright", 
         "width": 179, 
         "height": 46

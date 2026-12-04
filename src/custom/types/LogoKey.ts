@@ -43,5 +43,4 @@ export type LogoKey =
   | 'EFCore'
   | 'wordPress'
   | 'copilot'
-  | 'biome'
-  ;
+  | 'biome';

@@ -1,6 +1,6 @@
 import { defineConfig } from 'vitest/config';
 
-import { commonVitestConfig } from './vitest.common.config';
+import { commonVitestConfig } from './vitest.common.config.ts';
 
 export default defineConfig({
   test: {

@@ -41,5 +41,5 @@ export const logos: Record<LogoKey, string> = {
   EFCore: `${fullPath}EFCore.webp`,
   wordPress: `${fullPath}wordPress.webp`,
   copilot: `${fullPath}copilot.webp`,
-  biome: `${fullPath}biome.webp`
+  biome: `${fullPath}biome.webp`,
 };

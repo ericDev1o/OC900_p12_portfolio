@@ -3,7 +3,7 @@
 [![Accessibility tests](https://img.shields.io/badge/tests-manual-yellow.svg)](#test-please)
 
 ## clone & install using yarn, be welcome
-git clone https://github.com/ericDev1o/OC900_p12_portfolio.git
+git clone -b main https://github.com/ericDev1o/OC900_p12_portfolio.git
 yarn install
 ### detail: default branch is gh-pages
 ### you should, as often as possible, run
@@ -21,16 +21,6 @@ yarn dev
 #### CascadingStyleSheets CSS
 ##### W3C
 [https://jigsaw.w3.org/css-validator/](https://jigsaw.w3.org/css-validator/)
-##### stylelint pre-validate by linting
-yarn add -D stylelint stylelint-config-standard stylelint-config-tailwindcss
-###### stylelint.config.mjs
-/** @type {import('stylelint').Config} */
-export default {
-    extends: [
-        'stylelint-config-standard',
-        'stylelint-config-tailwindcss'    
-    ]
-}
 #### accessibility a11y
 ##### Tailwind motion-reduce
 ###### chromium browser manual test

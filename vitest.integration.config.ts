@@ -1,7 +1,7 @@
 import { defineConfig } from 'vitest/config';
 import { playwright } from '@vitest/browser-playwright';
 
-import { commonVitestConfig } from './vitest.common.config';
+import { commonVitestConfig } from './vitest.common.config.ts';
 
 /**
  * browser is for webkit via docker script test:webkit

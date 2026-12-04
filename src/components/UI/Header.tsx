@@ -31,19 +31,19 @@ export default function Header() {
             "
         >
           <li>
-            <LinkNav href="#vous+moi=nous" text="nous" />
+            <LinkNav href="#projets" text="Projets" />
           </li>
           <li>
-            <LinkNav href="#competences" text="compétences" />
+            <LinkNav href="#competences" text="Compétences" />
           </li>
           <li>
-            <LinkNav href="#projets" text="projets" />
+            <LinkNav href="#contact" text="Contact" />
           </li>
           <li>
-            <LinkNav href="#parcours" text="parcours" />
+            <LinkNav href="#parcours" text="Parcours" />
           </li>
           <li>
-            <LinkNav href="#contact" text="contact" />
+            <LinkNav href="#vous+moi=nous" text="Nous" />
           </li>
         </ul>
       </nav>

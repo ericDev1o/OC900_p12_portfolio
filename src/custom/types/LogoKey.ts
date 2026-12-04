@@ -23,7 +23,6 @@ export type LogoKey =
   | 'WAvE'
   | 'axeDevTool'
   | 'greenITanalysis'
-  | 'stylelint'
   | 'playwright'
   | 'linkedIn'
   | 'linkedInRetina'
@@ -44,5 +43,4 @@ export type LogoKey =
   | 'EFCore'
   | 'wordPress'
   | 'copilot'
-  | 'biome'
-  ;
+  | 'biome';

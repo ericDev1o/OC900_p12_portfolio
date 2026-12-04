@@ -21,7 +21,6 @@ export const logos: Record<LogoKey, string> = {
   WAvE: `${fullPath}WAvE.webp`,
   axeDevTool: `${fullPath}axeDevTool.webp`,
   greenITanalysis: `${fullPath}greenITanalysis.webp`,
-  stylelint: `${fullPath}stylelint.webp`,
   playwright: `${fullPath}playwright.webp`,
   linkedIn: `${fullPath}linkedIn.webp`,
   linkedInRetina: `${fullPath}linkedIn_w90px.webp`,
@@ -42,5 +41,5 @@ export const logos: Record<LogoKey, string> = {
   EFCore: `${fullPath}EFCore.webp`,
   wordPress: `${fullPath}wordPress.webp`,
   copilot: `${fullPath}copilot.webp`,
-  biome: `${fullPath}biome.webp`
+  biome: `${fullPath}biome.webp`,
 };

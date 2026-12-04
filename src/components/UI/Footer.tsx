@@ -113,184 +113,184 @@ export default function Footer() {
           >
             Mentions légales
           </h2>
-            <h3
-              className="
+          <h3
+            className="
                 pt-6
                 text-[1.25rem]
                 leading-loose"
-            >
-              Identité de l'hébergeur
-            </h3>
-              Ce site est hébergé par GitHub Pages, service de GitHub Inc.
-              <h4
-                className="
+          >
+            Identité de l'hébergeur
+          </h3>
+          Ce site est hébergé par GitHub Pages, service de GitHub Inc.
+          <h4
+            className="
                   pt-6
                   text-[1.25rem]
                   leading-loose"
-              >
-                Adresse
-              </h4>
-                88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis
-              <h4
-                className="
+          >
+            Adresse
+          </h4>
+          88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis
+          <h4
+            className="
                   pt-6
                   text-[1.25rem]
                   leading-loose"
-              >
-                Site web
-              </h4>
-              https://pages.github.com/
-            <h3
-              className="
+          >
+            Site web
+          </h4>
+          https://pages.github.com/
+          <h3
+            className="
                 pt-6
                 text-[1.25rem]
                 leading-loose"
-            >
-              Coordonnées du responsable du site
-            </h3>
-              <h4
-                className="
+          >
+            Coordonnées du responsable du site
+          </h3>
+          <h4
+            className="
                   pt-6
                   text-[1.25rem]
                   leading-loose"
-              >
-                Nom
-              </h4>
-                Eric Faraut
-              <h4
-                className="
+          >
+            Nom
+          </h4>
+          Eric Faraut
+          <h4
+            className="
                   pt-6
                   text-[1.25rem]
                   leading-loose"
-              >
-                Adresse courriel
-              </h4>
-                eric.faraut.pro.595@gmail.com
-            <h3
-              className="
+          >
+            Adresse courriel
+          </h4>
+          eric.faraut.pro.595@gmail.com
+          <h3
+            className="
                 pt-6
                 text-[1.25rem]
                 leading-loose"
-            >
-              Utilisation et protection de vos données personnelles
-            </h3>
-              Conformément au Règlement Général sur la Protection des Données (RGPD) 2016/679 et à la
-              loi « Informatique et Libertés » modifiée, je m'engage à protéger vos données
-              personnelles. Si des données personnelles ont été, de manière accidentelle ou illicite,
-              détruites, perdues, modifiées, divulguées (courriels transmis à des mauvais destinataires,
-              équipement perdu ou volé, publication involontaire de données sur Internet, etc.); cet
-              incident constitue une « violation de données ». Lorsqu’un tel incident se produit, il est
-              nécessaire de le documenter. En cas de contrôle, ce document est vérifié par les services
-              de la CNIL.
-              <h4
-                className="
+          >
+            Utilisation et protection de vos données personnelles
+          </h3>
+          Conformément au Règlement Général sur la Protection des Données (RGPD) 2016/679 et à la
+          loi « Informatique et Libertés » modifiée, je m'engage à protéger vos données
+          personnelles. Si des données personnelles ont été, de manière accidentelle ou illicite,
+          détruites, perdues, modifiées, divulguées (courriels transmis à des mauvais destinataires,
+          équipement perdu ou volé, publication involontaire de données sur Internet, etc.); cet
+          incident constitue une « violation de données ». Lorsqu’un tel incident se produit, il est
+          nécessaire de le documenter. En cas de contrôle, ce document est vérifié par les services
+          de la CNIL.
+          <h4
+            className="
                   pt-6
                   text-[1.25rem]
                   leading-loose"
-              >
-                Finalité
-              </h4>
-                Vos données sont collectées sur la base d'intérêts justifiés pour vous proposer un service
-                et à cette seule fin (RGPD art. 6 alinéa 1 chiffre 1 lettre f). Ce, dans la limite des
-                données que vous saisirez pour votre choix de créneau téléphonique via Calendly.
-              <h4
-                className="
+          >
+            Finalité
+          </h4>
+          Vos données sont collectées sur la base d'intérêts justifiés pour vous proposer un service
+          et à cette seule fin (RGPD art. 6 alinéa 1 chiffre 1 lettre f). Ce, dans la limite des
+          données que vous saisirez pour votre choix de créneau téléphonique via Calendly.
+          <h4
+            className="
                   pt-6
                   text-[1.25rem]
                   leading-loose"
-              >
-                Durée de conservation
-              </h4>
-                Vos données sont conservées selon Calendly.
-              <h4
-                className="
+          >
+            Durée de conservation
+          </h4>
+          Vos données sont conservées selon Calendly.
+          <h4
+            className="
                   pt-6
                   text-[1.25rem]
                   leading-loose"
-              >
-                Vos droits
-              </h4>
-                Conformément aux articles 15 à 18, 20, 7 alinéa 3, 77 et 21 du RGPD, vous disposez
-                respectivement des droits suivants: accès à vos données, rectification, effacement («
-                droit à l'oubli »), limitation du traitement, portabilité, révocation du consentement,
-                plainte auprès d'une autorité de surveillance, opposition dans la mesure où il existe des
-                raisons résultant de votre situation personnelle ou si l'opposition concerne la publicité
-                directe. Exercez s'il vous plaît ces droits en me contactant directement.
-              <h4
-                className="
+          >
+            Vos droits
+          </h4>
+          Conformément aux articles 15 à 18, 20, 7 alinéa 3, 77 et 21 du RGPD, vous disposez
+          respectivement des droits suivants: accès à vos données, rectification, effacement («
+          droit à l'oubli »), limitation du traitement, portabilité, révocation du consentement,
+          plainte auprès d'une autorité de surveillance, opposition dans la mesure où il existe des
+          raisons résultant de votre situation personnelle ou si l'opposition concerne la publicité
+          directe. Exercez s'il vous plaît ces droits en me contactant directement.
+          <h4
+            className="
                   pt-4
                   leading-loose"
-              >
-                Demande d’effacement et droit à l’oubli RGPD art. 17
-              </h4>
-                En tant que répondant·e utilisat·rice·eur du service, la suppression des données
-                personnelles vous concernant ne prend pas en compte les données stockées que toute
-                autorité administrative ou judiciaire pourrait avoir demandé avant que vous ayez demandé
-                leur suppression.
-              <h4
-                className="
+          >
+            Demande d’effacement et droit à l’oubli RGPD art. 17
+          </h4>
+          En tant que répondant·e utilisat·rice·eur du service, la suppression des données
+          personnelles vous concernant ne prend pas en compte les données stockées que toute
+          autorité administrative ou judiciaire pourrait avoir demandé avant que vous ayez demandé
+          leur suppression.
+          <h4
+            className="
                   pt-6
                   text-[1.25rem]
                   leading-loose"
-              >
-                Transfert de vos données
-              </h4>
-                Vos données sont transférées à Calendly. Voyez https://calendly.com/legal/privacy-notice.
-              <h4
-                className="
+          >
+            Transfert de vos données
+          </h4>
+          Vos données sont transférées à Calendly. Voyez https://calendly.com/legal/privacy-notice.
+          <h4
+            className="
                   pt-6
                   text-[1.25rem]
                   leading-loose"
-              >
-                Cookies et traçage
-              </h4>
-                Ce site https://ericdev1o.github.io/OC900_p12_portfolio/ n'utilise aucun cookie de suivi
-                ni outil de traçage. Aucune donnée de navigation n'est collectée sauf les informations que
-                vous renseignez volontairement.
-            <h3
-              className="
+          >
+            Cookies et traçage
+          </h4>
+          Ce site https://ericdev1o.github.io/OC900_p12_portfolio/ n'utilise aucun cookie de suivi
+          ni outil de traçage. Aucune donnée de navigation n'est collectée sauf les informations que
+          vous renseignez volontairement.
+          <h3
+            className="
                 pt-6
                 text-[1.25rem]
                 leading-loose"
-            >
-              Mention légale relative aux logos des marques
-            </h3>
-              <h4
-                className="
+          >
+            Mention légale relative aux logos des marques
+          </h3>
+          <h4
+            className="
                   pt-6
                   text-[1.25rem]
                   leading-loose"
-              >
-                Présence strictement informative et technique
-              </h4>
-                Les marques .NET, C#, ASP.NET, SQL Server, Docker, Cypress, xUnit, OpenAPI etc sont
-                majoritairement des marques déposées de leurs propriétaires respectifs (GitHub Inc.,
-                Microsoft Corporation, Docker Inc., Cypress.io, etc). Leur présence sur ce portfolio est
-                strictement informative et technique, afin d’identifier les technologies utilisées pour le
-                développement de ce projet personnel Cette utilisation ne constitue en aucun cas une
-                affiliation, un partenariat, un soutien ou un parrainage avec ces entités.
-              <h4
-                className="
+          >
+            Présence strictement informative et technique
+          </h4>
+          Les marques .NET, C#, ASP.NET, SQL Server, Docker, Cypress, xUnit, OpenAPI etc sont
+          majoritairement des marques déposées de leurs propriétaires respectifs (GitHub Inc.,
+          Microsoft Corporation, Docker Inc., Cypress.io, etc). Leur présence sur ce portfolio est
+          strictement informative et technique, afin d’identifier les technologies utilisées pour le
+          développement de ce projet personnel Cette utilisation ne constitue en aucun cas une
+          affiliation, un partenariat, un soutien ou un parrainage avec ces entités.
+          <h4
+            className="
                   pt-6
                   text-[1.25rem]
                   leading-loose"
-              >
-                Pratique open source de plus en plus répandue
-              </h4>
-                Pour information, la tendance est de déposer les logos sur GitHub et d'y associer la
-                licence de code, souvent ouverte comme par exemple Apache 2 et MIT. Voyez par exemple
-                https://github.com/OAI/OpenAPI-Style-Guide et https://github.com/dotnet/brand.
-              <h4
-                className="
+          >
+            Pratique open source de plus en plus répandue
+          </h4>
+          Pour information, la tendance est de déposer les logos sur GitHub et d'y associer la
+          licence de code, souvent ouverte comme par exemple Apache 2 et MIT. Voyez par exemple
+          https://github.com/OAI/OpenAPI-Style-Guide et https://github.com/dotnet/brand.
+          <h4
+            className="
                   pt-6
                   text-[1.25rem]
                   leading-loose"
-              >
-                Pour gagner du temps en toute légalité grâce à Wikimedia, sous réserve de votre
-                vérification
-              </h4>
-                Une grande partie des logos est aussi ouvertement accessible et utilisable selon
-                https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia.
+          >
+            Pour gagner du temps en toute légalité grâce à Wikimedia, sous réserve de votre
+            vérification
+          </h4>
+          Une grande partie des logos est aussi ouvertement accessible et utilisable selon
+          https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia.
         </article>
         <div
           className="

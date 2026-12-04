@@ -21,16 +21,6 @@ yarn dev
 #### CascadingStyleSheets CSS
 ##### W3C
 [https://jigsaw.w3.org/css-validator/](https://jigsaw.w3.org/css-validator/)
-##### stylelint pre-validate by linting
-yarn add -D stylelint stylelint-config-standard stylelint-config-tailwindcss
-###### stylelint.config.mjs
-/** @type {import('stylelint').Config} */
-export default {
-    extends: [
-        'stylelint-config-standard',
-        'stylelint-config-tailwindcss'    
-    ]
-}
 #### accessibility a11y
 ##### Tailwind motion-reduce
 ###### chromium browser manual test

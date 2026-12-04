@@ -5,6 +5,13 @@
 >
   <head>
     <meta charset="UTF-8">
+    <!-- 
+      CSP via <meta> — GitHub Pages blocks custom HTTP headers (no _headers/.htaccess).
+      See: https://github.com/orgs/community/discussions/199121
+      Service workers/scripts can't inject CSP headers either; <meta> is the only option.
+      React 19.3 preserves TrustedTypes objects without string coercion.
+      See: https://react.dev/blog/2026/09/09/react-19-3
+    -->
     <meta
       http-equiv="Content-Security-Policy"
       content="
@@ -43,7 +50,7 @@
         de composants react,
         d'état redux!"
     >
-    <script type="module" crossorigin src="./assets/index-CSCEx3JA.js"></script>
+    <script type="module" crossorigin src="./assets/index-ChJYyPO4.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-BANkpkXU.css">
   </head>
   <body
